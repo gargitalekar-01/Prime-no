@@ -1,14 +1,11 @@
-def is_prime(n):
-    if n <= 1:
-        return False
-    for i in range(2, int(n**0.5) + 1):
-        if n % i == 0:
-            return False
-    return True
+n = int(input("Enter number: "))
 
-# Example usage
-num = 29
-if is_prime(num):
-    print(f"{num} is a prime number")
+if n > 1:
+    for i in range(2, n):
+        if n % i == 0:
+            print("Not Prime")
+            break
+    else:
+        print("Prime")
 else:
-    print(f"{num} is not a prime number")
+    print("Not Prime")
